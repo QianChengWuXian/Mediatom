@@ -592,6 +592,14 @@ Pod::Spec.new do |s|
     ss.vendored_frameworks = 'MediatomiOS/SFAdFlGAAdapter.xcframework'
   end
 
+    #优优互联黑盒
+    s.subspec 'SFAdMedproFSAdapter' do |ss|
+    ss.ios.deployment_target = '12.0'
+    ss.dependency 'MediatomiOS/MSaas'
+    ss.dependency 'MedproFSCore'
+    ss.vendored_frameworks = 'MediatomiOS/SFAdMedproFSAdapter.xcframework'
+  end
+
 end
 
 
