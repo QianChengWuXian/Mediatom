@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name         = "MediatomiOS"
-  s.version      = "2.9.0.5.4"
+  s.version      = "2.9.0.5.5"
   s.summary      = "Mobile App Aggregation Ad SDK of Mediatom SDK for iOS."
   s.description  = <<-DESC
             Mediatom SDK is an advertising aggregation SDK that allows you to monetize iOS applications through Mediatom advertising.
@@ -320,7 +320,7 @@ Pod::Spec.new do |s|
   
   s.subspec 'SFAdDmAdapter' do |ss|
     ss.ios.deployment_target = '11.0'
-    ss.dependency 'DomobSDK-CN'
+    ss.dependency 'DomobSDK'
     ss.dependency 'MediatomiOS/MSaas'
     ss.vendored_frameworks = 'MediatomiOS/SFAdDmAdapter.xcframework'
   end
